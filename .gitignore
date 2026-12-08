@@ -57,3 +57,6 @@ node_modules/
 **/node_modules/
 .env
 **/.env
+
+# cookies de sessao (nunca versionar)
+*cookies*.txt
